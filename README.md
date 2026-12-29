@@ -6,7 +6,7 @@
 
 ## Published research
 
-Each title opens the version of record. Download the typeset PDF and any supplementary ZIP from GitHub Releases. The editorial office updates this archive manually after publication.
+Each title opens the version of record. Download the typeset PDF and any supplementary ZIP from GitHub Releases. The archive checks for new publications daily.
 
 | Article | Title | Files |
 | :--- | :--- | :--- |
