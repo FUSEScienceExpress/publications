@@ -1,11 +1,6 @@
 name: Archive published papers
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 17 * * *'
-  push:
-    branches: [main]
-    paths: [sync.py, .github/workflows/archive.yml]
 permissions:
   contents: write
 concurrency: fuse-publications
